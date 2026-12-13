@@ -1,0 +1,8 @@
+# Compiled executables
+procinfo
+procinfo_dynamic
+procinfo_static
+
+# Generated files
+*.o
+*.i
