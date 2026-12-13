@@ -76,7 +76,7 @@ gcc -Wall -Wextra -std=c11 procinfo.c -o procinfo
 ./procinfo
 ```
 
-The program successfully displayed the process ID, parent process ID, current time, and executable path.
+The program successfully displayed the process ID, parent process ID, current time, and the literal /proc/self/exe path. The program prints this path rather than resolving it to the executable's actual filename., parent process ID, current time, and executable path.
 
 ![Program execution](screenshots/01-program-output.png)
 
