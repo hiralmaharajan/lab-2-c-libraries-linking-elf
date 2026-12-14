@@ -3,7 +3,9 @@
 
 int main(void)
 {
-    int *forheap = malloc(sizeof(int));
+    int *forheap;
+
+    forheap = malloc(sizeof(int));
 
     if (forheap == NULL)
     {
@@ -13,10 +15,10 @@ int main(void)
 
     *forheap = 30;
 
-    printf("=== Pointer and Heap Memory ===\n\n");
-    printf("Address of pointer (Stack): %p\n", (void *)&forheap);
-    printf("Address of data (Heap):    %p\n", (void *)forheap);
-    printf("Value stored:               %d\n", *forheap);
+    printf("=== Pointer and Heap Memory ===\n");
+    printf("Address of pointer (STACK): %p\n", (void *)&forheap);
+    printf("Address of data (HEAP): %p\n", (void *)forheap);
+    printf("Value stored: %d\n", *forheap);
 
     free(forheap);
 
